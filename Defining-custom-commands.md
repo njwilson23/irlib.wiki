@@ -11,8 +11,8 @@ console.register(irlib.app.mapcommands)
 
 Adding custom filters has two parts:
 
-1. writing new `Command` classes an placing them in a Python module
-2. registering the module with `icepick`
+1. writing new `Command` classes and placing them in a Python module
+2. registering the module
 
 ## Writing a custom Command module
 
