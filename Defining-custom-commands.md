@@ -113,12 +113,12 @@ So to use the command in `myfilters.py`, we would first import it at the top of
 ```python
 # [other import statements]
 import myfilters
-[...]
+...
 ```
 and then we would register the module toward the bottom, but before the *icepick* main
 loop starts:
 ```python
-[...]
+...
 console.register(myfilters)
 console.start()
 ```
@@ -130,7 +130,7 @@ Opening `icepick`, we can see our new command:
 ```
 >> help
 
-[...]
+...
 
 	Available Filter commands
 
@@ -147,7 +147,7 @@ Opening `icepick`, we can see our new command:
 	highpass_td
 	gc
 
-[...]
+...
 ```
 
 ```
