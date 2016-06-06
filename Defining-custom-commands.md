@@ -1,6 +1,6 @@
 # Adding customized filters to the irlib GUI apps
 
-`icepick` dynamically loads commands and filters when it starts.
+*icepick* dynamically loads commands and filters when it starts.
 This happens in the lines in the `icepick2.py` file that look like:
 
 ```python
@@ -103,16 +103,19 @@ class ReversePolarityAndCap(FilterCommandBase):
         return
 ```
 
+You can place as many custom commands as you like in `myfilters.py`.
+
 ## Registering the commands
 
 At the moment, `icepick2.py` needs to be modified directly to add new filters.
-For example, pretend that we want to add commands from an additional Python
-module, `myfilters.py`. To do that, we would first import it at the top of
+So to use the command in `myfilters.py`, we would first import it at the top of
 `icepick2.py`:
 ```python
+# [other import statements]
 import myfilters
+[...]
 ```
-and then we would register the module toward the bottom, but before the app main
+and then we would register the module toward the bottom, but before the *icepick* main
 loop starts:
 ```python
 [...]
