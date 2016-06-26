@@ -1,1 +1,5 @@
-Welcome to the radar_tools wiki!
+# IcePick/irlib wiki
+
+## Topics:
+
+[]Defining custom commands in IcePick
